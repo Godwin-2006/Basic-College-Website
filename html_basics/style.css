@@ -1,0 +1,115 @@
+html, body{
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+     
+ 
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.7),
+        rgba(0,0,0,0.7)
+    ),
+    url("sngcefull.jpg");
+
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+
+/* Header */
+
+header{
+    background:#003366;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+/* Navigation */
+
+nav{
+    background:#0055a5;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:rgb(255, 0, 157);
+}
+
+/* Content */
+
+.container{
+    width:80%;
+    margin:auto;
+    padding:30px;
+}
+
+h2{
+    color:antiquewhite;
+    margin-bottom:15px;
+}
+
+p{
+    color:antiquewhite;
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+/* Gallery */
+
+.gallery{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.gallery img{
+    width:300px;
+    height:200px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgb(255,0,157);
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+    transition:0.3s;
+}
+
+/* Contact Box */
+
+.contact-box{
+    background: #003366;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgb(255,0,157);
+}
+
+/* Footer */
+
+footer{
+    color:white;
+    text-align:center;
+    padding:200px;
+    margin-top:30px;
+}
